@@ -13,7 +13,7 @@ I do electronics, 3D printing, FPV drones, and computer programming, specificall
 
 I am currently working on my own software ecosystem for the x86_64 especially.
 
-## Send me Bitcoin:
+## My Bitcoin address, if anyone needs to send me any, for whatever reason:
 `bc1qnynxp2fzds4dcl2ct0hy34gvx6tuwxgqygaq2t`
 
 ## Things by me (lots is missing)
